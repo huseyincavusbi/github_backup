@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-24.04-arm
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Display system and runner geolocation information
         run: |
@@ -27,7 +27,7 @@ jobs:
           curl -s https://ipinfo.io/json || curl -s https://ifconfig.me/all
 
       - name: Setup uv and Python 3.13
-        uses: astral-sh/setup-uv@v5
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: "3.13"
           enable-cache: true
